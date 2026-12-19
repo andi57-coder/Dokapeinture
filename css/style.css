@@ -22,7 +22,7 @@
   --prusse: #0b3946;      /* bleu du logo */
   --prusse-2: #12495a;
   --bleu-zone: #2f7487;   /* bleu plus clair du fond « On se déplace chez vous » */
-  --bleu-pied: #24606f;   
+  --bleu-pied: #24606f;   /* bleu du pied de page, un ton sous --bleu-zone */
   --rouge: #e23019;       /* rouge du logo, réservé aux actions */
   --rouge-fonce: #b9230f;
   --mur: #f6f8f8;         /* blanc mur, légèrement froid */
@@ -234,9 +234,9 @@ body.menu-ouvert { overflow: hidden; }
 /* ==========================================================
    ZONE D'INTERVENTION
    ========================================================== */
-.zone { background: var(--prusse); color: #fff; padding: clamp(64px, 9vw, 110px) 0; }
+.zone { background: var(--bleu-zone); color: #fff; padding: clamp(64px, 9vw, 110px) 0; }
 .zone h2 { color: #fff; }
-.zone .bloc-entete p { color: #b9cdd2; }
+.zone .bloc-entete p { color: #e6f0f2; }
 
 .trajet {
   list-style: none; margin: 0; padding: 0;
@@ -245,7 +245,7 @@ body.menu-ouvert { overflow: hidden; }
 }
 .trajet::before {             /* la route */
   content: ""; position: absolute; left: 11px; top: 14px; bottom: 14px;
-  border-left: 2px dashed rgba(255,255,255,.35);
+  border-left: 2px dashed rgba(255,255,255,.5);
 }
 .trajet li {
   position: relative; padding: 12px 0 12px 44px;
@@ -254,13 +254,13 @@ body.menu-ouvert { overflow: hidden; }
 .trajet li::before {          /* l'étape */
   content: ""; position: absolute; left: 4px; top: 50%; translate: 0 -50%;
   width: 16px; height: 16px; border-radius: 50%;
-  background: var(--prusse); border: 3px solid #fff;
+  background: var(--bleu-zone); border: 3px solid #fff;
 }
 .trajet li.base::before { background: var(--rouge); border-color: var(--rouge); }
 .trajet li small {
-  display: block; font-family: var(--texte); font-size: .9rem; color: #b9cdd2; margin-top: 4px;
+  display: block; font-family: var(--texte); font-size: .9rem; color: #e6f0f2; margin-top: 4px;
 }
-.trajet li.autour { color: #b9cdd2; }
+.trajet li.autour { color: #e6f0f2; }
 
 /* ==========================================================
    ENTREPRISE
@@ -512,7 +512,7 @@ body.visionneuse-ouverte { overflow: hidden; }
 /* ==========================================================
    PIED DE PAGE
    ========================================================== */
-.pied { background: var(--encre); color: #b9cdd2; padding: 64px 0 28px; font-size: .95rem; }
+.pied { background: var(--bleu-pied); color: #dbe7ea; padding: 64px 0 28px; font-size: .95rem; }
 .pied-grille { display: grid; gap: 40px; }
 .pied-marque { display: flex; align-items: center; gap: 16px; }
 .pied-marque img { width: 54px; background: #fff; border-radius: 50%; padding: 6px; }
@@ -524,9 +524,9 @@ body.visionneuse-ouverte { overflow: hidden; }
 .reseaux { display: flex !important; gap: 14px !important; }
 .reseaux a {
   width: 44px; height: 44px; border-radius: 50%;
-  background: rgba(255,255,255,.08); display: grid; place-items: center;
+  background: rgba(255,255,255,.9); display: grid; place-items: center;
 }
-.reseaux a:hover { background: rgba(255,255,255,.18); }
+.reseaux a:hover { background: #fff; transform: translateY(-2px); }
 .reseaux img { width: 22px; height: 22px; }
 .pied-bas {
   margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.12);
@@ -566,7 +566,7 @@ body { padding-bottom: 56px; }
   .nuancier { grid-template-columns: 1fr 1fr; }
   .teinte { grid-template-columns: 1fr; grid-template-rows: 220px auto; }
   .trajet { grid-template-columns: repeat(4, auto); justify-content: space-between; }
-  .trajet::before { left: 8px; right: 8px; top: 7px; bottom: auto; border-left: 0; border-top: 2px dashed rgba(255,255,255,.35); }
+  .trajet::before { left: 8px; right: 8px; top: 7px; bottom: auto; border-left: 0; border-top: 2px dashed rgba(255,255,255,.5); }
   .trajet li { padding: 40px 0 0; }
   .trajet li::before { left: 0; top: 0; translate: 0 0; }
   .avis-grille { grid-template-columns: 1fr 1.6fr; }
