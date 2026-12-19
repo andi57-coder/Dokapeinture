@@ -21,6 +21,8 @@
 :root {
   --prusse: #0b3946;      /* bleu du logo */
   --prusse-2: #12495a;
+  --bleu-zone: #2f7487;   /* bleu plus clair du fond « On se déplace chez vous » */
+  --bleu-pied: #24606f;   
   --rouge: #e23019;       /* rouge du logo, réservé aux actions */
   --rouge-fonce: #b9230f;
   --mur: #f6f8f8;         /* blanc mur, légèrement froid */
