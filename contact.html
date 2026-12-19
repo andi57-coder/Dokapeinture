@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact et devis | Doka Peinture</title>
+  <meta name="description" content="Contactez Doka Peinture pour un devis de peinture, enduits ou sols.">
+  <meta name="theme-color" content="#0b3946">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preload" href="fonts/archivo-black.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="entete">
+    <div class="conteneur">
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Doka Peinture, retour à l'accueil" width="92" height="76"></a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="chantiers.html">Réalisations</a></li>
+          <li><a href="index.html#entreprise">L'entreprise</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete-actions">
+        <a class="btn btn-contour entete-tel" href="tel:+33758135569">07 58 13 55 69</a>
+        <a class="btn btn-rouge entete-tel" href="contact.html">Demander un devis</a>
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="menu-mobile" id="menu-mobile">
+    <ul>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="chantiers.html">Réalisations</a></li>
+      <li><a href="index.html#entreprise">L'entreprise</a></li>
+      <li><a href="contact.html">Demander un devis</a></li>
+    </ul>
+    <div class="menu-infos">
+      <p>71 B rue des Volontaires<br>57950 Montigny-lès-Metz</p>
+      <p><a href="tel:+33758135569">07 58 13 55 69</a><br><a href="mailto:dokapeinture@gmail.com">dokapeinture@gmail.com</a></p>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <section class="page-entete">
+      <div class="conteneur">
+        <h1>Parlons de votre projet</h1>
+        <p>Remplissez le formulaire ou appelez-nous directement. Nous répondons rapidement.</p>
+      </div>
+    </section>
+
+    <section class="conteneur contact-grille">
+      <div>
+        <ul class="coordonnees">
+          <li><span class="icone"><img src="images/icon-phone.png" alt=""></span><div><span>Téléphone</span><a href="tel:+33758135569">07 58 13 55 69</a></div></li>
+          <li><span class="icone"><img src="images/icon-mail.png" alt=""></span><div><span>E-mail</span><a href="mailto:dokapeinture@gmail.com">dokapeinture@gmail.com</a></div></li>
+          <li><span class="icone"><img src="images/icon-location.png" alt=""></span><div><span>Adresse</span><strong>71 B rue des Volontaires, 57950 Montigny-lès-Metz</strong></div></li>
+        </ul>
+        <img class="contact-photo" src="images/contact-fond.jpg" alt="" loading="lazy">
+      </div>
+
+      <!-- Le formulaire ouvre la messagerie du visiteur.
+           Pour recevoir les messages directement, remplacez l'action par un service comme Formspree. -->
+      <form class="formulaire" action="mailto:dokapeinture@gmail.com" method="post" enctype="text/plain">
+        <h2>Demande de devis</h2>
+        <p class="aide">Les champs marqués d'un astérisque sont obligatoires.</p>
+        <div class="duo">
+          <div class="champ"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name"></div>
+          <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="family-name"></div>
+        </div>
+        <div class="duo">
+          <div class="champ"><label for="email">E-mail *</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="champ"><label for="telephone">Téléphone</label><input type="tel" id="telephone" name="telephone" autocomplete="tel"></div>
+        </div>
+        <div class="champ">
+          <label for="service">Type de travaux</label>
+          <select id="service" name="service">
+            <option>Peinture</option>
+            <option>Revêtements muraux</option>
+            <option>Enduits</option>
+            <option>Revêtements de sols</option>
+            <option>Autre / plusieurs</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label for="message">Votre projet * <small>(pièces, surface, délais…)</small></label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-rouge">Envoyer ma demande</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="pied">
+    <div class="conteneur">
+      <div class="pied-grille">
+        <div>
+          <div class="pied-marque"><img src="images/peintre.png" alt=""><strong>Doka Peinture</strong></div>
+          <p style="margin-top:16px;max-width:36ch">Peinture, revêtements muraux, enduits et sols pour les particuliers et les professionnels, à Metz et dans toute la Moselle.</p>
+          <ul class="reseaux">
+            <li><a href="#" aria-label="Instagram"><img src="images/instagram.png" alt=""></a></li>
+            <li><a href="#" aria-label="Facebook"><img src="images/meta.png" alt=""></a></li>
+            <li><a href="#" aria-label="LinkedIn"><img src="images/linkedin.png" alt=""></a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Nous trouver</h3>
+          <ul>
+            <li>71 B rue des Volontaires<br>57950 Montigny-lès-Metz</li>
+            <li><a href="tel:+33758135569">07 58 13 55 69</a></li>
+            <li><a href="mailto:dokapeinture@gmail.com">dokapeinture@gmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Le site</h3>
+          <ul>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="chantiers.html">Réalisations</a></li>
+            <li><a href="contact.html">Contact et devis</a></li>
+            <li><a href="#">Mentions légales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pied-bas">
+        <span>© <span class="annee">2026</span> Doka Peinture. Tous droits réservés.</span>
+        <span>Site créé par Fakaj Kostandin</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barre d'appel rapide (mobile) -->
+  <nav class="barre-mobile" aria-label="Contact rapide">
+    <a class="appeler" href="tel:+33758135569">Appeler</a>
+    <a class="devis" href="contact.html">Demander un devis</a>
+  </nav>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
